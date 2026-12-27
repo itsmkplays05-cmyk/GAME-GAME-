@@ -458,10 +458,10 @@ const say=t=>{$('msg').textContent=t;msgT=1.6},tap=(id,f)=>$(id).addEventListene
 const nextCar=()=>{CT=(CT+1)%TYPES.length;CC=CCS[CT];buildCar();say(P.n)},nextCol=()=>{CC=(CC+1)%PAINT.length;buildCar()};
 tap('CA',nextCar);tap('CO',nextCol);const DR={h:32,d:22};tap('C',()=>{camMode=(camMode+1)%5;say(['Chase view','Interior view','Far view','Bumper view','Drone view'][camMode]);$('DU').style.display=$('DD').style.display=camMode===4?'flex':'none'});tap('DU',()=>{DR.h=Math.min(140,DR.h+10)});tap('DD',()=>{DR.h=Math.max(8,DR.h-10)});tap('AU',()=>{AUTO=!AUTO;$('AU').classList.toggle('on',AUTO);say(AUTO?'Autopilot ON - press brake or steer to take over':'Autopilot OFF')});tap('X',spawn);
 let menuOn=true,gfx=1;const GFX=['LOW','HIGH','ULTRA'];
-function menuShow(on,paused){menuOn=on;document.body.classList.toggle('mo',on);$('menu').style.display=on?'flex':'none';$('mGo').textContent=paused?'RESUME':'PLAY';$('mt2').textContent=paused?'PAUSED':'ITS_MK_PLAYS'}
-function menuUpd(){$('mCar').textContent='CAR:  '+P.n;$('mGfx').textContent='GRAPHICS:  '+GFX[gfx]}
+function menuShow(on,paused){menuOn=on;document.body.classList.toggle('mo',on);$('menu').style.display=on?'flex':'none';$('mGo').textContent=paused?'RESUME':'PLAY';menuUpd();$('mt2').textContent=paused?'PAUSED':'ITS_MK_PLAYS'}
+function menuUpd(){$('mCar').innerHTML='CAR<span class="val">'+P.n+'</span>';$('mCol').innerHTML='CHANGE COLOR<span class="val sw" style="background:#'+PAINT[CC].toString(16).padStart(6,'0')+'"></span>';$('mGfx').textContent='GRAPHICS:  '+GFX[gfx]}
 function setGfx(){qPR=Math.min(devicePixelRatio,[.9,1.5,2.5][gfx]);R.setPixelRatio(qPR);rs();sun.castShadow=gfx>0;const m=gfx===2?2048:1024,s=sun.shadow;if(s.mapSize.x!==m){s.mapSize.set(m,m);s.map&&s.map.dispose();s.map=null}qFix=gfx!==1}
-$('mCar').onclick=()=>{nextCar();menuUpd()};$('mCol').onclick=()=>nextCol();$('mGfx').onclick=()=>{gfx=(gfx+1)%3;OPT.gfx=gfx;SV('ccOpt',OPT);setGfx();menuUpd()};
+$('mCar').onclick=()=>{nextCar();menuUpd()};$('mCol').onclick=()=>{nextCol();menuUpd()};$('mGfx').onclick=()=>{gfx=(gfx+1)%3;OPT.gfx=gfx;SV('ccOpt',OPT);setGfx();menuUpd()};
 $('mGo').onclick=()=>menuShow(false);$('mHelp').onclick=()=>{const h=$('mhelp');h.style.display=h.style.display==='block'?'none':'block'};
 tap('MN',()=>menuShow(true,true));addEventListener('keydown',e=>{if(e.key==='Escape'||e.key==='p'||e.key==='P')menuShow(!menuOn,true)});
 $('mSet').onclick=()=>{const m=$('mset');m.style.display=m.style.display==='block'?'none':'block'};$('mSetX').onclick=()=>{$('mset').style.display='none'};

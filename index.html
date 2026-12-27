@@ -28,7 +28,7 @@ body.mo .b,body.mo #mini,body.mo #hud,body.mo #glow,body.mo #msg{display:none!im
 .mbox{margin-left:5vw;width:min(340px,88vw);color:#fff;padding:8px 0}
 #mt{font:900 32px Arial;letter-spacing:1px;line-height:1}#mt2{color:#ffd84a;font:700 14px Arial;margin:4px 0 12px}
 .mb{display:block;width:100%;height:42px;margin:6px 0;border:2px solid #fff6;border-radius:12px;background:#ffffff1f;color:#fff;font:700 14px Arial;letter-spacing:.5px}
-#mGo{background:#1c69d4;height:52px;font-size:17px}
+
 #mhelp{display:none;font:12px/1.5 Arial;color:#dde;background:#0008;padding:8px;border-radius:8px}
 #MN{left:470px}
 body.v3 .b,body.v3 #mini,body.v3 #hud,body.v3 #glow,body.v3 #msg{display:none!important}
@@ -42,8 +42,8 @@ body.v3 .b,body.v3 #mini,body.v3 #hud,body.v3 #glow,body.v3 #msg{display:none!im
 #mlogo{position:absolute;left:4vw;top:4vh}#mt{font:900 clamp(30px,6.4vw,58px) Arial;letter-spacing:2px;color:#fff;text-shadow:0 0 18px #e0102a,0 3px 0 #7a0014;line-height:1}#mt2{color:#ff6b7d;font:700 13px Arial;letter-spacing:4px;margin-top:6px}
 #mleft{position:absolute;left:4vw;top:34vh;width:min(250px,44vw);max-height:62vh;overflow:auto}
 .mb{display:block;width:100%;height:44px;margin:7px 0;border:2px solid #fff5;border-radius:12px;background:#ffffff1f;color:#fff;font:700 14px Arial;letter-spacing:.5px}
-#mGo{position:absolute;right:5vw;bottom:12vh;width:min(250px,42vw);height:72px;font:900 26px Arial;letter-spacing:3px;color:#fff;background:linear-gradient(180deg,#ff2b4a,#b0001c);border:2px solid #fff;border-radius:40px;box-shadow:0 8px 26px #e0102a99}
-#mSet{position:absolute;right:14px;top:12px;height:42px;padding:0 16px;border:2px solid #fff6;border-radius:12px;background:#0b1623cc;color:#fff;font:700 13px Arial}
+
+
 #mset{position:absolute;right:14px;top:62px;width:min(280px,72vw);background:#0b1623f2;border:1px solid #fff4;border-radius:14px;padding:12px;display:none;color:#fff}
 #mhelp{display:none;font:12px/1.5 Arial;color:#dde;background:#000a;padding:8px;border-radius:8px;margin-top:6px}
 #joy{position:fixed;left:3vw;bottom:7vh;width:150px;height:150px;border-radius:50%;background:#ffffff1c;border:2px solid #fff6;display:none;touch-action:none;z-index:4}
@@ -62,11 +62,15 @@ body.foot #EX{right:156px;top:auto;bottom:62px;width:84px;height:84px;border-rad
 .tag{position:fixed;z-index:5;transform:translate(-50%,-100%);font:700 12px Arial;color:#fff;background:#000a;border:1px solid #35ff6a;border-radius:8px;padding:2px 7px;white-space:nowrap;pointer-events:none}
 #CA,#CO{display:none!important}#stat{left:auto;right:12px;top:4px;bottom:auto;transform:none;text-align:right}#hud{top:32px}
 #menu{background:linear-gradient(90deg,#05070df0 0,#05070dc0 34%,#05070d00 62%)}#mt{font-style:italic;font-size:clamp(30px,8vmin,80px)}
-#mleft{top:27vh;width:clamp(220px,28vw,360px);max-height:70vh}#mleft .mb{text-align:left;padding-left:18px;height:clamp(40px,10vmin,60px);border:0;border-left:4px solid #e0102a;border-radius:4px;background:linear-gradient(90deg,#ffffff22,#ffffff05);letter-spacing:2px}
+#mleft{top:22vh;width:clamp(220px,28vw,360px);max-height:76vh}#mleft .mb{text-align:left;padding-left:18px;height:clamp(36px,9vmin,56px);border:0;border-left:4px solid #e0102a;border-radius:4px;background:linear-gradient(90deg,#ffffff22,#ffffff05);letter-spacing:2px}
 #mp,#mset{inset:0;width:auto;max-height:none;border:0;border-radius:0;background:radial-gradient(circle at 30% 15%,#1c2c4cf7,#05070dfc);padding:16px;overflow:auto;touch-action:pan-y}#mset>*{display:block;width:min(380px,100%);margin:8px auto;text-align:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;max-width:760px;margin:0 auto}.card{background:#101a2e;border:1px solid #ffffff26;border-radius:18px;padding:14px 16px;box-shadow:0 18px 50px #0009}.card b{font-size:17px;letter-spacing:2px}
 .pri{background:linear-gradient(180deg,#ff2b4a,#b0001c)!important}#shop .mb{height:auto;padding:7px}#shop small{font:11px Arial;color:#ffd84a}
 #ed{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);display:none;flex-wrap:wrap;justify-content:center;gap:6px;width:min(360px,80vw);z-index:9;background:#0b1623f2;border:1px solid #fff5;border-radius:14px;padding:10px;color:#fff;text-align:center;font:700 12px Arial}#ed button{padding:10px 12px;border:0;border-radius:10px;font:700 13px Arial;background:#1d3a57;color:#fff}
+#mleft{touch-action:pan-y}#mleft .mb{display:flex;align-items:center;justify-content:space-between;padding:0 14px 0 18px;margin:6px 0}
+#mleft #mGo{background:linear-gradient(180deg,#ff2b4a,#b0001c);border-left-color:#fff;font-size:17px;letter-spacing:3px}
+#mleft .sub::after{content:'\203A';font-size:24px;color:#ff2b4a}
+.val{padding:3px 9px;border:1px solid #fff5;border-radius:4px;background:#0008;font-size:12px;letter-spacing:1px}.val.sw{width:16px;height:16px;padding:0;border-color:#fff}
 </style></head><body class="mo">
 <div id="load">Loading Extreme Drive Real...</div>
 <canvas id="c"></canvas><div id="glow"></div><canvas id="mini" width="220" height="220"></canvas>
@@ -74,17 +78,17 @@ body.foot #EX{right:156px;top:auto;bottom:62px;width:84px;height:84px;border-rad
 <div id="v3"><div id="v3k">3D MAP &middot; drag: rotate &middot; pinch: zoom &middot; 2 fingers: move &middot; RED beam = petrol pump &middot; BLUE beam = you</div><button id="v3t">TOP</button><button id="v3l">TILT</button><button id="v3u">YOU</button><button id="v3s">SPIN</button><button id="v3r">RELIEF</button><button id="v3x">CLOSE</button></div>
 <div id="menu">
 <div id="mlogo"><div id="mt">CRIMSON CITY</div><div id="mt2">ITS_MK_PLAYS</div></div>
-<button id="mSet">&#9881; SETTINGS</button>
-<div id="mleft"><button class="mb" id="mNet">MULTIPLAYER</button><button class="mb" id="mCar">CAR</button><button class="mb" id="mCol">CHANGE COLOR</button><button class="mb" id="mHelp">HOW TO PLAY</button>
+
+<div id="mleft"><button class="mb" id="mGo">PLAY</button><button class="mb sub" id="mNet">MULTIPLAYER</button><button class="mb" id="mCar">CAR</button><button class="mb" id="mCol">CHANGE COLOR</button><button class="mb sub" id="mSet">SETTINGS</button><button class="mb sub" id="mHelp">HOW TO PLAY</button>
 <div id="mhelp"><b>Car:</b> steer with arrows, GAS / BRAKE, NITRO boost, CAM = chase / interior / far / bumper / drone, AUTO = autopilot. EXIT leaves the car.<br><b>On foot:</b> left joystick to walk (push far to run), JUMP on the right, ENTER to get back in.<br>Tap the round map for the full map: drag, zoom, tap to set a waypoint, 3D VIEW. Stop at a red pump and hold FILL PETROL.<br><b>Keyboard:</b> WASD / arrows, Space, Shift, C camera, F fuel, E exit/enter, Esc pause.</div></div>
-<button id="mGo">PLAY</button><div id="mp"><div class="grid"><div class="card"><b>PUBLIC WORLD</b><input id="pn" maxlength="12" placeholder="Your name"><button class="mb pri" id="mPub">JOIN PUBLIC WORLD</button><button class="mb" id="mpX">BACK</button></div><div class="card"><b>PRIVATE ROOM</b><input id="rn" maxlength="20" placeholder="Room name"><input id="rc" maxlength="12" placeholder="Invite code (your own)"><select id="rm"><option value="2">2 players</option><option value="4">4 players</option><option value="8" selected>8 players</option><option value="12">12 players</option><option value="16">16 players</option></select><button class="mb pri" id="mCre">CREATE ROOM</button><button class="mb" id="mJoin">JOIN WITH CODE</button></div></div></div>
+<div id="mp"><div class="grid"><div class="card"><b>PUBLIC WORLD</b><input id="pn" maxlength="12" placeholder="Your name"><button class="mb pri" id="mPub">JOIN PUBLIC WORLD</button><button class="mb" id="mpX">BACK</button></div><div class="card"><b>PRIVATE ROOM</b><input id="rn" maxlength="20" placeholder="Room name"><input id="rc" maxlength="12" placeholder="Invite code (your own)"><select id="rm"><option value="2">2 players</option><option value="4">4 players</option><option value="8" selected>8 players</option><option value="12">12 players</option><option value="16">16 players</option></select><button class="mb pri" id="mCre">CREATE ROOM</button><button class="mb" id="mJoin">JOIN WITH CODE</button></div></div></div>
 <div id="mset"><b>SETTINGS</b><button class="mb" id="mGfx">GRAPHICS</button><button class="mb" id="mSnd">SOUND:  ON</button><button class="mb" id="mShk">CAMERA SHAKE:  ON</button><button class="mb" id="mSetX">DONE</button></div>
 </div><div id="pm"><b>&#9981; PETROL PUMP</b><div id="pl">0.00 L</div><div id="pa">Rs 0.00</div><small>Rs 104.90 / litre</small></div><div class="b" id="FL">&#9981; HOLD: FILL PETROL</div>
 <div class="b s" id="CA">CAR</div><div class="b s" id="CO">COLOR</div><div class="b s" id="C">CAM</div><div class="b s" id="X">RESET</div><div class="b s" id="HN">HORN</div><div class="b s" id="MN">MENU</div><div class="b s" id="AU">AUTO</div><div class="b s" id="DU">DRONE UP</div><div class="b s" id="DD">DRONE DOWN</div><div class="b s" id="EX">EXIT</div><div class="b" id="JP">JUMP</div><div class="b" id="shopB">SHOP</div><div id="shop"></div><div id="stat"></div><div id="ed"><div style="width:100%">Drag a button to move it. Tap one, then change it.</div><button data-a="s-">SIZE -</button><button data-a="s+">SIZE +</button><button data-a="o-">FADE</button><button data-a="o+">SOLID</button><button data-a="sh">SHAPE</button><button data-a="rs">RESET</button><button data-a="ok">SAVE</button></div>
 <div class="b" id="L">&#9664;</div><div class="b" id="Rt">&#9654;</div>
 <div class="b" id="B">BRAKE<br>/REVERSE</div><div class="b" id="G">GAS</div><div class="b" id="H">HAND<br>BRAKE</div><div class="b" id="NO">NITRO</div>
 <script>
-var L=document.getElementById('load'),V='?v=15';
+var L=document.getElementById('load'),V='?v=16';
 function ld(s,ok,er){var e=document.createElement('script');e.src=s;e.onload=ok;e.onerror=er;document.head.appendChild(e)}
 function fail(m){L.style.display='flex';L.innerHTML=m}
 var S3=['https://cdnjs.cloudflare.com/ajax/libs/three.r128/three.min.js','https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js','libs/three.min.js'];
