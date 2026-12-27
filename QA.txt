@@ -1,0 +1,9 @@
+Crimson City v17 - checklist (phone पर)
+1. Settings में QA DEBUG ON करें: pen 0.000 के पास रहना चाहिए।
+2. ढलान, पुल, चौराहे और highway के किनारे पर गाड़ी चलाएँ: पहिए सड़क के ऊपर रहें।
+3. पाँचों camera में इमारत के पास घूमें: camera दीवार के अंदर न जाए।
+4. WEATHER RAIN + HIGH/ULTRA: बारिश, गीली सड़क पर गाड़ी की reflection।
+5. LOW, MEDIUM, HIGH, ULTRA बदलकर FPS देखें; कमज़ोर फ़ोन पर LOW/MEDIUM।
+6. Petrol खत्म करें: LOW FUEL alert और TOW बटन आए।
+7. दो फ़ोन एक room में: कार पूरी दिखे, ping आए, code पर tap करने से copy हो।
+8. 10 मिनट लगातार चलाएँ, room 3 बार छोड़कर जुड़ें: FPS धीरे-धीरे न गिरे।
