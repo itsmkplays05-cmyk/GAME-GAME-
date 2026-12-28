@@ -75,9 +75,10 @@ body.foot #EX{right:156px;top:auto;bottom:62px;width:84px;height:84px;border-rad
 #tow{position:fixed;left:calc(50% - 80px);top:104px;width:160px;height:42px;display:none;border:0;border-radius:10px;background:#f59e0b;font:900 13px Arial}
 #stat{pointer-events:auto}#mset label{color:#fff;font:700 13px Arial}#mset input{width:100%}#edw{width:100%;color:#ffd84a}
 body[data-state=MAP] :is(#L,#Rt,#G,#B,#NO,#EX,#JP,#C,#X,#HN,#AU,#shopB,#tow,#joy,#hud){display:none!important}
+#sl{position:fixed;inset:0;pointer-events:none;opacity:0;background:repeating-conic-gradient(from 0deg,#fff0 0 5deg,#ffffff38 5.4deg,#fff0 6deg);-webkit-mask:radial-gradient(circle,transparent 42%,#000 80%);mask:radial-gradient(circle,transparent 42%,#000 80%)}
 </style></head><body class="mo">
 <div id="load">Loading Extreme Drive Real...</div>
-<canvas id="c"></canvas><div id="vg"></div><div id="glow"></div><canvas id="mini" width="220" height="220"></canvas>
+<canvas id="c"></canvas><div id="vg"></div><div id="sl"></div><div id="glow"></div><canvas id="mini" width="220" height="220"></canvas>
 <div id="hud"><div id="spd">0<small> km/h</small></div><div id="sc">SCORE 0 | TIME 90</div><div id="nb"><div id="nf"></div></div><div id="fu"><div id="ff"></div></div><div id="fi">FUEL 0 L</div></div><div id="msg"></div><div id="uw"></div><div id="joy"><div id="knob"></div></div><div id="fm"><canvas id="fmc"></canvas><button id="fm3">3D VIEW</button><button id="fmx">&#10005;</button><button id="fmp">+</button><button id="fmm">&minus;</button><button id="fme">ME</button></div>
 <div id="v3"><div id="v3k">3D MAP &middot; drag: rotate &middot; pinch: zoom &middot; 2 fingers: move &middot; RED beam = petrol pump &middot; BLUE beam = you</div><button id="v3t">TOP</button><button id="v3l">TILT</button><button id="v3u">YOU</button><button id="v3s">SPIN</button><button id="v3r">RELIEF</button><button id="v3x">CLOSE</button></div>
 <div id="menu">
@@ -92,7 +93,7 @@ body[data-state=MAP] :is(#L,#Rt,#G,#B,#NO,#EX,#JP,#C,#X,#HN,#AU,#shopB,#tow,#joy
 <div class="b" id="L">&#9664;</div><div class="b" id="Rt">&#9654;</div>
 <div class="b" id="B">BRAKE<br>/REVERSE</div><div class="b" id="G">GAS</div><div class="b" id="H">HAND<br>BRAKE</div><div class="b" id="NO">NITRO</div>
 <script>
-var L=document.getElementById('load'),V='?v=17';
+var L=document.getElementById('load'),V='?v=19';
 function ld(s,ok,er){var e=document.createElement('script');e.src=s;e.onload=ok;e.onerror=er;document.head.appendChild(e)}
 function fail(m){L.style.display='flex';L.innerHTML=m}
 var S3=['https://cdnjs.cloudflare.com/ajax/libs/three.r128/three.min.js','https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js','libs/three.min.js'];
